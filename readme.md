@@ -20,7 +20,7 @@ pip install -r requirements.txt
 
 3. Execute o script:
 
-python gerar_qrcode.py
+python urlqrcode.py
 
 Informe a URL e o nome do arquivo quando solicitado.
 
